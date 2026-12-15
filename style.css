@@ -1,0 +1,33 @@
+:root{--paper:#fbfaf6;--ink:#1c1c1a;--muted:#5c5c55;--rule:#d8d4c8;--accent:#3c4a34;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;}
+main{max-width:44rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+a:hover{text-decoration-thickness:2px}
+header.site{max-width:44rem;margin:0 auto;padding:1.25rem 1.25rem 0;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;font-family:ui-sans-serif,system-ui,sans-serif;font-size:.85rem;letter-spacing:.02em}
+header.site a{color:var(--muted);text-decoration:none}
+header.site a:hover{color:var(--ink)}
+h1{font-size:2rem;line-height:1.2;margin:.4rem 0 .6rem}
+h2{font-size:1.25rem;margin:2.4rem 0 .6rem}
+h3{font-size:1.02rem;margin:1.6rem 0 .35rem;font-family:ui-sans-serif,system-ui,sans-serif;letter-spacing:.01em}
+p{margin:.7rem 0}
+.sub{color:var(--muted);font-size:1.05rem}
+hr{border:0;border-top:1px solid var(--rule);margin:2.5rem 0}
+ul{margin:.6rem 0 .9rem;padding-left:1.2rem}
+li{margin:.35rem 0}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;background:#f0ede3;padding:.08em .3em;border-radius:3px}
+.tag{font-family:ui-sans-serif,system-ui,sans-serif;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.proves{border-left:3px solid #7d8f6a;padding:.1rem 0 .1rem .9rem;margin:1rem 0}
+.doesnot{border-left:3px solid #b8805f;padding:.1rem 0 .1rem .9rem;margin:1rem 0}
+.unverified{border-left:3px solid #9a9a92;padding:.1rem 0 .1rem .9rem;margin:1rem 0;color:var(--muted)}
+.card{border:1px solid var(--rule);border-radius:6px;padding:1rem 1.1rem;margin:1rem 0;background:#fff}
+.card h3{margin-top:0}
+.offer{border:1px solid var(--rule);background:#fff;border-radius:6px;padding:1.1rem 1.2rem;margin:2.2rem 0}
+.offer p{margin:.45rem 0}
+footer{max-width:44rem;margin:0 auto;padding:1.5rem 1.25rem 3rem;border-top:1px solid var(--rule);color:var(--muted);font-family:ui-sans-serif,system-ui,sans-serif;font-size:.82rem;line-height:1.55}
+.small{font-size:.88rem;color:var(--muted)}
+@media (prefers-color-scheme:dark){
+:root{--paper:#171714;--ink:#e9e6db;--muted:#a3a096;--rule:#33322c;--accent:#b9c9a4}
+code{background:#26251f}.card,.offer{background:#1d1d19}header.site a:hover{color:var(--ink)}
+}
